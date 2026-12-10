@@ -1,0 +1,531 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "mc-dungeons-ii-port:item/scythe_unique",
+		"particle": "mc-dungeons-ii-port:item/scythe_unique"
+	},
+	"elements": [
+		{
+			"name": "scythe_unique",
+			"from": [11, 11.5, 7],
+			"to": [13.5, 12.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [7.5, 3.5, 5, 4.5], "texture": "#0"},
+				"east": {"uv": [7.25, 3.5, 7.5, 4.5], "texture": "#0"},
+				"south": {"uv": [5, 3.5, 7.5, 4.5], "texture": "#0"},
+				"west": {"uv": [5, 3.5, 5.25, 4.5], "texture": "#0"},
+				"up": {"uv": [5, 3.5, 7.5, 3.75], "texture": "#0"},
+				"down": {"uv": [5, 4.25, 7.5, 4.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [10, 11.5, 7],
+			"to": [11, 12, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [5, 4, 4, 4.5], "texture": "#0"},
+				"east": {"uv": [4.75, 4, 5, 4.5], "texture": "#0"},
+				"south": {"uv": [4, 4, 5, 4.5], "texture": "#0"},
+				"west": {"uv": [4, 4, 4.25, 4.5], "texture": "#0"},
+				"up": {"uv": [4, 4, 5, 4.25], "texture": "#0"},
+				"down": {"uv": [4, 4.25, 5, 4.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [13.5, 10.5, 7],
+			"to": [14.5, 12, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [8.5, 4, 7.5, 5.5], "texture": "#0"},
+				"east": {"uv": [8.25, 4, 8.5, 5.5], "texture": "#0"},
+				"south": {"uv": [7.5, 4, 8.5, 5.5], "texture": "#0"},
+				"west": {"uv": [7.5, 4, 7.75, 5.5], "texture": "#0"},
+				"up": {"uv": [7.5, 4, 8.5, 4.25], "texture": "#0"},
+				"down": {"uv": [7.5, 5.25, 8.5, 5.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [12, 11, 7],
+			"to": [13.5, 11.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [7.5, 4.5, 6, 5], "texture": "#0"},
+				"east": {"uv": [7.25, 4.5, 7.5, 5], "texture": "#0"},
+				"south": {"uv": [6, 4.5, 7.5, 5], "texture": "#0"},
+				"west": {"uv": [6, 4.5, 6.25, 5], "texture": "#0"},
+				"up": {"uv": [6, 4.5, 7.5, 4.75], "texture": "#0"},
+				"down": {"uv": [6, 4.75, 7.5, 5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [14.5, 9.5, 7],
+			"to": [15, 11.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [9, 4.5, 8.5, 6.5], "texture": "#0"},
+				"east": {"uv": [8.75, 4.5, 9, 6.5], "texture": "#0"},
+				"south": {"uv": [8.5, 4.5, 9, 6.5], "texture": "#0"},
+				"west": {"uv": [8.5, 4.5, 8.75, 6.5], "texture": "#0"},
+				"up": {"uv": [8.5, 4.5, 9, 4.75], "texture": "#0"},
+				"down": {"uv": [8.5, 6.25, 9, 6.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [13, 10.5, 7],
+			"to": [13.5, 11, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [7.5, 5, 7, 5.5], "texture": "#0"},
+				"east": {"uv": [7.25, 5, 7.5, 5.5], "texture": "#0"},
+				"south": {"uv": [7, 5, 7.5, 5.5], "texture": "#0"},
+				"west": {"uv": [7, 5, 7.25, 5.5], "texture": "#0"},
+				"up": {"uv": [7, 5, 7.5, 5.25], "texture": "#0"},
+				"down": {"uv": [7, 5.25, 7.5, 5.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [15, 7, 7],
+			"to": [15.5, 11, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [9.5, 5, 9, 9], "texture": "#0"},
+				"east": {"uv": [9.25, 5, 9.5, 9], "texture": "#0"},
+				"south": {"uv": [9, 5, 9.5, 9], "texture": "#0"},
+				"west": {"uv": [9, 5, 9.25, 9], "texture": "#0"},
+				"up": {"uv": [9, 5, 9.5, 5.25], "texture": "#0"},
+				"down": {"uv": [9, 8.75, 9.5, 9], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [14, 10, 7],
+			"to": [14.5, 10.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [8.5, 5.5, 8, 6], "texture": "#0"},
+				"east": {"uv": [8.25, 5.5, 8.5, 6], "texture": "#0"},
+				"south": {"uv": [8, 5.5, 8.5, 6], "texture": "#0"},
+				"west": {"uv": [8, 5.5, 8.25, 6], "texture": "#0"},
+				"up": {"uv": [8, 5.5, 8.5, 5.75], "texture": "#0"},
+				"down": {"uv": [8, 5.75, 8.5, 6], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [15.5, 7, 7],
+			"to": [16, 10.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [10, 5.5, 9.5, 9], "texture": "#0"},
+				"east": {"uv": [9.75, 5.5, 10, 9], "texture": "#0"},
+				"south": {"uv": [9.5, 5.5, 10, 9], "texture": "#0"},
+				"west": {"uv": [9.5, 5.5, 9.75, 9], "texture": "#0"},
+				"up": {"uv": [9.5, 5.5, 10, 5.75], "texture": "#0"},
+				"down": {"uv": [9.5, 8.75, 10, 9], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [16, 7, 7],
+			"to": [16.5, 10, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [10.5, 6, 10, 9], "texture": "#0"},
+				"east": {"uv": [10.25, 6, 10.5, 9], "texture": "#0"},
+				"south": {"uv": [10, 6, 10.5, 9], "texture": "#0"},
+				"west": {"uv": [10, 6, 10.25, 9], "texture": "#0"},
+				"up": {"uv": [10, 6, 10.5, 6.25], "texture": "#0"},
+				"down": {"uv": [10, 8.75, 10.5, 9], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [17, 9, 7],
+			"to": [18, 10, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [12, 6, 11, 7], "texture": "#0"},
+				"east": {"uv": [11.75, 6, 12, 7], "texture": "#0"},
+				"south": {"uv": [11, 6, 12, 7], "texture": "#0"},
+				"west": {"uv": [11, 6, 11.25, 7], "texture": "#0"},
+				"up": {"uv": [11, 6, 12, 6.25], "texture": "#0"},
+				"down": {"uv": [11, 6.75, 12, 7], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [16.5, 6.5, 7],
+			"to": [17, 9.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [11, 6.5, 10.5, 9.5], "texture": "#0"},
+				"east": {"uv": [10.75, 6.5, 11, 9.5], "texture": "#0"},
+				"south": {"uv": [10.5, 6.5, 11, 9.5], "texture": "#0"},
+				"west": {"uv": [10.5, 6.5, 10.75, 9.5], "texture": "#0"},
+				"up": {"uv": [10.5, 6.5, 11, 6.75], "texture": "#0"},
+				"down": {"uv": [10.5, 9.25, 11, 9.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [17, 8, 7],
+			"to": [17.5, 9, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [11.5, 7, 11, 8], "texture": "#0"},
+				"east": {"uv": [11.25, 7, 11.5, 8], "texture": "#0"},
+				"south": {"uv": [11, 7, 11.5, 8], "texture": "#0"},
+				"west": {"uv": [11, 7, 11.25, 8], "texture": "#0"},
+				"up": {"uv": [11, 7, 11.5, 7.25], "texture": "#0"},
+				"down": {"uv": [11, 7.75, 11.5, 8], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [14.5, 7, 7],
+			"to": [15, 8.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [9, 7.5, 8.5, 9], "texture": "#0"},
+				"east": {"uv": [8.75, 7.5, 9, 9], "texture": "#0"},
+				"south": {"uv": [8.5, 7.5, 9, 9], "texture": "#0"},
+				"west": {"uv": [8.5, 7.5, 8.75, 9], "texture": "#0"},
+				"up": {"uv": [8.5, 7.5, 9, 7.75], "texture": "#0"},
+				"down": {"uv": [8.5, 8.75, 9, 9], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [13.5, 6.5, 7],
+			"to": [14.5, 8, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [8.5, 8, 7.5, 9.5], "texture": "#0"},
+				"east": {"uv": [8.25, 8, 8.5, 9.5], "texture": "#0"},
+				"south": {"uv": [7.5, 8, 8.5, 9.5], "texture": "#0"},
+				"west": {"uv": [7.5, 8, 7.75, 9.5], "texture": "#0"},
+				"up": {"uv": [7.5, 8, 8.5, 8.25], "texture": "#0"},
+				"down": {"uv": [7.5, 9.25, 8.5, 9.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [12.5, 6, 7],
+			"to": [13.5, 7.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [7.5, 8.5, 6.5, 10], "texture": "#0"},
+				"east": {"uv": [7.25, 8.5, 7.5, 10], "texture": "#0"},
+				"south": {"uv": [6.5, 8.5, 7.5, 10], "texture": "#0"},
+				"west": {"uv": [6.5, 8.5, 6.75, 10], "texture": "#0"},
+				"up": {"uv": [6.5, 8.5, 7.5, 8.75], "texture": "#0"},
+				"down": {"uv": [6.5, 9.75, 7.5, 10], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [17, 6.5, 7],
+			"to": [17.5, 7.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [11.5, 8.5, 11, 9.5], "texture": "#0"},
+				"east": {"uv": [11.25, 8.5, 11.5, 9.5], "texture": "#0"},
+				"south": {"uv": [11, 8.5, 11.5, 9.5], "texture": "#0"},
+				"west": {"uv": [11, 8.5, 11.25, 9.5], "texture": "#0"},
+				"up": {"uv": [11, 8.5, 11.5, 8.75], "texture": "#0"},
+				"down": {"uv": [11, 9.25, 11.5, 9.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [12, 4.5, 7],
+			"to": [12.5, 7, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [6.5, 9, 6, 11.5], "texture": "#0"},
+				"east": {"uv": [6.25, 9, 6.5, 11.5], "texture": "#0"},
+				"south": {"uv": [6, 9, 6.5, 11.5], "texture": "#0"},
+				"west": {"uv": [6, 9, 6.25, 11.5], "texture": "#0"},
+				"up": {"uv": [6, 9, 6.5, 9.25], "texture": "#0"},
+				"down": {"uv": [6, 11.25, 6.5, 11.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [17.5, 6.5, 7],
+			"to": [18, 7, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [12, 9, 11.5, 9.5], "texture": "#0"},
+				"east": {"uv": [11.75, 9, 12, 9.5], "texture": "#0"},
+				"south": {"uv": [11.5, 9, 12, 9.5], "texture": "#0"},
+				"west": {"uv": [11.5, 9, 11.75, 9.5], "texture": "#0"},
+				"up": {"uv": [11.5, 9, 12, 9.25], "texture": "#0"},
+				"down": {"uv": [11.5, 9.25, 12, 9.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [11.5, 5, 7],
+			"to": [12, 6.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [6, 9.5, 5.5, 11], "texture": "#0"},
+				"east": {"uv": [5.75, 9.5, 6, 11], "texture": "#0"},
+				"south": {"uv": [5.5, 9.5, 6, 11], "texture": "#0"},
+				"west": {"uv": [5.5, 9.5, 5.75, 11], "texture": "#0"},
+				"up": {"uv": [5.5, 9.5, 6, 9.75], "texture": "#0"},
+				"down": {"uv": [5.5, 10.75, 6, 11], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [10.5, 5, 7],
+			"to": [11.5, 6, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [5.5, 10, 4.5, 11], "texture": "#0"},
+				"east": {"uv": [5.25, 10, 5.5, 11], "texture": "#0"},
+				"south": {"uv": [4.5, 10, 5.5, 11], "texture": "#0"},
+				"west": {"uv": [4.5, 10, 4.75, 11], "texture": "#0"},
+				"up": {"uv": [4.5, 10, 5.5, 10.25], "texture": "#0"},
+				"down": {"uv": [4.5, 10.75, 5.5, 11], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [10, 3.5, 7],
+			"to": [10.5, 5.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [4.5, 10.5, 4, 12.5], "texture": "#0"},
+				"east": {"uv": [4.25, 10.5, 4.5, 12.5], "texture": "#0"},
+				"south": {"uv": [4, 10.5, 4.5, 12.5], "texture": "#0"},
+				"west": {"uv": [4, 10.5, 4.25, 12.5], "texture": "#0"},
+				"up": {"uv": [4, 10.5, 4.5, 10.75], "texture": "#0"},
+				"down": {"uv": [4, 12.25, 4.5, 12.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [12.5, 4, 7],
+			"to": [13, 5.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [7, 10.5, 6.5, 12], "texture": "#0"},
+				"east": {"uv": [6.75, 10.5, 7, 12], "texture": "#0"},
+				"south": {"uv": [6.5, 10.5, 7, 12], "texture": "#0"},
+				"west": {"uv": [6.5, 10.5, 6.75, 12], "texture": "#0"},
+				"up": {"uv": [6.5, 10.5, 7, 10.75], "texture": "#0"},
+				"down": {"uv": [6.5, 11.75, 7, 12], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [10.5, 4, 7],
+			"to": [11, 5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [5, 11, 4.5, 12], "texture": "#0"},
+				"east": {"uv": [4.75, 11, 5, 12], "texture": "#0"},
+				"south": {"uv": [4.5, 11, 5, 12], "texture": "#0"},
+				"west": {"uv": [4.5, 11, 4.75, 12], "texture": "#0"},
+				"up": {"uv": [4.5, 11, 5, 11.25], "texture": "#0"},
+				"down": {"uv": [4.5, 11.75, 5, 12], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [13, 3.5, 7],
+			"to": [13.5, 5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [7.5, 11, 7, 12.5], "texture": "#0"},
+				"east": {"uv": [7.25, 11, 7.5, 12.5], "texture": "#0"},
+				"south": {"uv": [7, 11, 7.5, 12.5], "texture": "#0"},
+				"west": {"uv": [7, 11, 7.25, 12.5], "texture": "#0"},
+				"up": {"uv": [7, 11, 7.5, 11.25], "texture": "#0"},
+				"down": {"uv": [7, 12.25, 7.5, 12.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [9.5, 3, 7],
+			"to": [10, 4.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [4, 11.5, 3.5, 13], "texture": "#0"},
+				"east": {"uv": [3.75, 11.5, 4, 13], "texture": "#0"},
+				"south": {"uv": [3.5, 11.5, 4, 13], "texture": "#0"},
+				"west": {"uv": [3.5, 11.5, 3.75, 13], "texture": "#0"},
+				"up": {"uv": [3.5, 11.5, 4, 11.75], "texture": "#0"},
+				"down": {"uv": [3.5, 12.75, 4, 13], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [13.5, 3, 7],
+			"to": [14, 4.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [8, 11.5, 7.5, 13], "texture": "#0"},
+				"east": {"uv": [7.75, 11.5, 8, 13], "texture": "#0"},
+				"south": {"uv": [7.5, 11.5, 8, 13], "texture": "#0"},
+				"west": {"uv": [7.5, 11.5, 7.75, 13], "texture": "#0"},
+				"up": {"uv": [7.5, 11.5, 8, 11.75], "texture": "#0"},
+				"down": {"uv": [7.5, 12.75, 8, 13], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [9, 2.5, 7],
+			"to": [9.5, 4, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [3.5, 12, 3, 13.5], "texture": "#0"},
+				"east": {"uv": [3.25, 12, 3.5, 13.5], "texture": "#0"},
+				"south": {"uv": [3, 12, 3.5, 13.5], "texture": "#0"},
+				"west": {"uv": [3, 12, 3.25, 13.5], "texture": "#0"},
+				"up": {"uv": [3, 12, 3.5, 12.25], "texture": "#0"},
+				"down": {"uv": [3, 13.25, 3.5, 13.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [14, 3.5, 7],
+			"to": [14.5, 4, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [8.5, 12, 8, 12.5], "texture": "#0"},
+				"east": {"uv": [8.25, 12, 8.5, 12.5], "texture": "#0"},
+				"south": {"uv": [8, 12, 8.5, 12.5], "texture": "#0"},
+				"west": {"uv": [8, 12, 8.25, 12.5], "texture": "#0"},
+				"up": {"uv": [8, 12, 8.5, 12.25], "texture": "#0"},
+				"down": {"uv": [8, 12.25, 8.5, 12.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [8, 2.5, 7],
+			"to": [9, 3.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [3, 12.5, 2, 13.5], "texture": "#0"},
+				"east": {"uv": [2.75, 12.5, 3, 13.5], "texture": "#0"},
+				"south": {"uv": [2, 12.5, 3, 13.5], "texture": "#0"},
+				"west": {"uv": [2, 12.5, 2.25, 13.5], "texture": "#0"},
+				"up": {"uv": [2, 12.5, 3, 12.75], "texture": "#0"},
+				"down": {"uv": [2, 13.25, 3, 13.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [7.5, 1, 7],
+			"to": [8, 3, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [2, 13, 1.5, 15], "texture": "#0"},
+				"east": {"uv": [1.75, 13, 2, 15], "texture": "#0"},
+				"south": {"uv": [1.5, 13, 2, 15], "texture": "#0"},
+				"west": {"uv": [1.5, 13, 1.75, 15], "texture": "#0"},
+				"up": {"uv": [1.5, 13, 2, 13.25], "texture": "#0"},
+				"down": {"uv": [1.5, 14.75, 2, 15], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [8, 1.5, 7],
+			"to": [8.5, 2.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [2.5, 13.5, 2, 14.5], "texture": "#0"},
+				"east": {"uv": [2.25, 13.5, 2.5, 14.5], "texture": "#0"},
+				"south": {"uv": [2, 13.5, 2.5, 14.5], "texture": "#0"},
+				"west": {"uv": [2, 13.5, 2.25, 14.5], "texture": "#0"},
+				"up": {"uv": [2, 13.5, 2.5, 13.75], "texture": "#0"},
+				"down": {"uv": [2, 14.25, 2.5, 14.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [7, 0.5, 7],
+			"to": [7.5, 2, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [1.5, 14, 1, 15.5], "texture": "#0"},
+				"east": {"uv": [1.25, 14, 1.5, 15.5], "texture": "#0"},
+				"south": {"uv": [1, 14, 1.5, 15.5], "texture": "#0"},
+				"west": {"uv": [1, 14, 1.25, 15.5], "texture": "#0"},
+				"up": {"uv": [1, 14, 1.5, 14.25], "texture": "#0"},
+				"down": {"uv": [1, 15.25, 1.5, 15.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [6.5, 0, 7],
+			"to": [7, 1.5, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [1, 14.5, 0.5, 16], "texture": "#0"},
+				"east": {"uv": [0.75, 14.5, 1, 16], "texture": "#0"},
+				"south": {"uv": [0.5, 14.5, 1, 16], "texture": "#0"},
+				"west": {"uv": [0.5, 14.5, 0.75, 16], "texture": "#0"},
+				"up": {"uv": [0.5, 14.5, 1, 14.75], "texture": "#0"},
+				"down": {"uv": [0.5, 15.75, 1, 16], "texture": "#0"}
+			}
+		},
+		{
+			"name": "scythe_unique",
+			"from": [6, 0, 7],
+			"to": [6.5, 1, 7.5],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [6, 0, 7]},
+			"faces": {
+				"north": {"uv": [0.5, 15, 0, 16], "texture": "#0"},
+				"east": {"uv": [0.25, 15, 0.5, 16], "texture": "#0"},
+				"south": {"uv": [0, 15, 0.5, 16], "texture": "#0"},
+				"west": {"uv": [0, 15, 0.25, 16], "texture": "#0"},
+				"up": {"uv": [0, 15, 0.5, 15.25], "texture": "#0"},
+				"down": {"uv": [0, 15.75, 0.5, 16], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-23.75, 0, 0],
+			"translation": [2.5, 3.25, -2.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-26.25, 0, 0],
+			"translation": [-2.25, 3.25, -2.75]
+		},
+		"firstperson_righthand": {
+			"rotation": [51, 0, 0],
+			"translation": [-1.25, 2.75, 3.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [51, 0, 0],
+			"translation": [0, 1.5, 2.75]
+		},
+		"head": {
+			"rotation": [-108, 0, 0],
+			"translation": [11.75, -25.75, -12.75]
+		}
+	},
+	"groups": [
+		{
+			"name": "scythe_unique",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]
+		}
+	]
+}

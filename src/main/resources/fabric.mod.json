@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "mc-dungeons-ii-port",
+	"version": "${version}",
+	"name": "MC Dungeons II: Port",
+	"description": "Porting MCD II to Minecraft Java",
+	"authors": [
+		"Amethyst"
+	],
+	"contact": {
+		"homepage": "modrinth.com/AmethystOS04",
+		"sources": "*"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mc-dungeons-ii-port/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"mcdii.amethyst.MCDungeonsIIPort"
+		]
+	},
+	"mixins": [
+		"mc-dungeons-ii-port.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
